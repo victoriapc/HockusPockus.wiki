@@ -1,7 +1,7 @@
 # Welcome to the HockusPockus wiki!
 
-### Material needed
+### [Material Needed](https://github.com/victoriapc/HockusPockus/wiki/Material-needed)
 
-### How to assemble
+### [How to assemble](https://github.com/victoriapc/HockusPockus/wiki/How-to-assemble)
 
-### Install the code
+### [Install the code](https://github.com/victoriapc/HockusPockus/wiki/Install-the-code)
