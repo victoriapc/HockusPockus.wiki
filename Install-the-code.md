@@ -5,7 +5,7 @@
 
 ROS Melodic Morenia for Ubuntu 18.04 was used in this project. 
 
-The following steps can be use to install it:
+The following steps can be use to install it :
 
 http://wiki.ros.org/melodic
 
@@ -26,7 +26,7 @@ The web interface uses http-server. You need to install npm beforehand in order 
     sudo apt install npm
     sudo npm install http-server -g
 
-In order to use the code, you need to clone it in a catkin workspace, located in your home directory.
+In order to use the code, you need to clone it in a catkin workspace, located in a directory named 'hockus' created below.
 
     cd ~/
     mkdir -p hockus/src/
@@ -45,7 +45,7 @@ Configure your webcam by finding its path. Currently, the used path is /dev/vide
 
 If it's not the case, change the path in the webcam's launch file.
 
-You are now ready to launch the interface.
+You are now ready to launch the interface from the hockus folder.
 
     cd ~/hockus/
     source devel/setup.bash
