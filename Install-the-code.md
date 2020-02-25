@@ -1,5 +1,8 @@
 ## Linux
 
+To use ROS Melodic on a Raspberry Pi, you need to flash your microSD card with Ubuntu Mate 18.04. You can follow the tutorial below.
+
+https://roboticsbackend.com/install-ubuntu-mate-18-04-on-raspberry-pi-3-b/
 
 ## ROS
 
