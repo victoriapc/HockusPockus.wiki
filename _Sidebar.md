@@ -1,4 +1,4 @@
-## [HockusPockus Wiki](https://github.com/victoriapc/HockusPockus/wiki/Home)
+### [HockusPockus Wiki](https://github.com/victoriapc/HockusPockus/wiki/Home)
 
 Computer:
 - [Setting up the computer](https://github.com/victoriapc/HockusPockus/wiki/Install-the-code)
