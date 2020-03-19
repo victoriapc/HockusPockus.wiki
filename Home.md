@@ -7,7 +7,7 @@ The HockusPockus project uses a computer and a Raspberry Pi 3B+ in order to run 
 ### Setting up the computer
 The computer is the host of the ROSMASTER. It is in charge of the vision, the UI and the communication. The steps to set it up can be found here:
 
-- [Setting Up the Computer](https://github.com/victoriapc/HockusPockus/wiki/Install-the-code)
+- [Setting Up the Computer](https://github.com/victoriapc/HockusPockus/wiki/Setting-up-the-computer)
 
 ### Setting up the Pi
 The Pi is in charge of the motors. It receives the commands from a ROS topic. These steps allow you configure it.
