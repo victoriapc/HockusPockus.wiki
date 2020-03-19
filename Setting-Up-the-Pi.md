@@ -1,0 +1,60 @@
+# Setting Up the Pi
+## Ubuntu Mate
+Ubuntu Mate's Raspberry Pi version is used in order to have access to ROS Melodic. Multiple step-by-step installation guides can be found online, but the main steps are:
+1. Download Ubuntu Mate ([here](www.ubuntu-mate.org/raspberry-pi/))
+2. Download a SD card flasher (ex. [Balena Etcher](www.balena.io/etcher/))
+3. Flash the image on your SD card
+
+Once your SD card is ready, you can boot your Pi. A screen, a keyboard and a mouse are needed to navigate in the Pi. Since your Pi is booting for the first time, you'll have to fill out a few information before accessing the desktop. 
+
+From your desktop, open a new terminal. You can update your Pi with the following commands:
+
+    sudo apt update
+    sudo apt install
+
+## SSH
+With SSH, the Pi will be accessible from your computer. For this section, you'll still need the screen, the keyboard and the mouse. 
+
+Connect the Pi to the computer with an Ethernet cable. In your _Network Connections_, edit the wired connection. Under the *IPv4 Settings* tab, select **Shared to other computers** as the preferred method. Save the changes.
+
+In a new terminal, you need to download OpenSSH Server, and start the service.
+    
+    sudo apt install openssh-server
+    sudo systemctl enable ssh.service
+    sudo systemctl start ssh.service
+    sudo dpkg-reconfigure openssh-server
+
+Your Pi should now be accessible from your computer. To access it, you need to find the IP adress of your Pi.
+
+    hostname -I
+
+From your computer, you can connect to your Pi with (your password will be needed):
+
+    ssh name_of_your_pi@ip_adress
+
+> name_of_your_pi: ex. hockus is the name in hockus@pockus
+
+> ip_adress: found with hostname
+
+You're now able to access to your Pi from your laptop.
+
+## ROS
+Directly on your Pi or by SSH, you need to install ROS Melodic. The steps to follow can be found [here](http://wiki.ros.org/melodic/Installation/Ubuntu). 
+
+In the section 1.4, it is recommended to download the **desktop** version (not desktop-full). 
+
+## Hockus Pockus
+The final step is to download Hockus Pockus' source code. You need to install Git beforehand.
+    
+    sudo apt install git
+
+Create your ROS workspace and build it.
+
+    cd
+    mkdir -p hockus/src
+    cd hockus/src
+    git clone https://github.com/victoriapc/HockusPockus.git
+    cd ..
+    catkin_make
+
+Your Pi is fully setup!
