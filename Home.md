@@ -15,8 +15,8 @@ The Pi is in charge of the motors. It receives the commands from a ROS topic. Th
 - [Setting Up the Pi](https://github.com/victoriapc/HockusPockus/wiki/Setting-Up-the-Pi)
 
 ## Mechanical
-[Material Needed](https://github.com/victoriapc/HockusPockus/wiki/Material-needed)
+- [Material Needed](https://github.com/victoriapc/HockusPockus/wiki/Material-needed)
 
-[How to assemble](https://github.com/victoriapc/HockusPockus/wiki/How-to-assemble)
+- [How to assemble](https://github.com/victoriapc/HockusPockus/wiki/How-to-assemble)
 
 ## User Interaction
