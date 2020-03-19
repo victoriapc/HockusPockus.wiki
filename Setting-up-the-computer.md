@@ -1,5 +1,5 @@
 ## Ubuntu 18.04
-Ubuntu 18.04 is used in order to have access to ROS Melodic. Multiple step-by-step installation guides can be found online, but we recommand Ubuntu's guide, that can be found [here](www.ubuntu.com/tutorials/tutorial-install-ubuntu-desktop). You may need to create a bootable USB stick, using this [tutorial](www.ubuntu.com/tutorials/tutorial-create-a-usb-stick-on-windows).
+Ubuntu 18.04 is used in order to have access to ROS Melodic. Multiple step-by-step installation guides can be found online, but we recommand Ubuntu's guide, that can be found [here](https://ubuntu.com/tutorials/tutorial-install-ubuntu-desktop). You may need to create a bootable USB stick, using this [tutorial](https://ubuntu.com/tutorials/tutorial-create-a-usb-stick-on-windows).
 
 Once the installation is complete, open a new terminal. You need to update your computer before doing the next steps.
 
@@ -10,7 +10,7 @@ Once the installation is complete, open a new terminal. You need to update your 
 
 The next thing you need to install is ROS Melodic. Follow the steps provided on this page:
 
-- www.wiki.ros.org/melodic/Installation/Ubuntu
+- https://wiki.ros.org/melodic/Installation/Ubuntu
 
 ## Linux
 
