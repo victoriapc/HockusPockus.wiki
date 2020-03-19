@@ -1,5 +1,4 @@
-# Welcome to the HockusPockus wiki!
-
+# Welcome to the Hockus Pockus Wiki!
 This Wiki contains all the information in order to build our project. It is divided in three sections: computer, mechanical and user interaction.
 
 ## Computer
