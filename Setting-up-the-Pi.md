@@ -1,4 +1,3 @@
-# Setting up the Pi
 ## Ubuntu Mate
 Ubuntu Mate's Raspberry Pi version is used in order to have access to ROS Melodic. Multiple step-by-step installation guides can be found online, but the main steps are:
 1. Download Ubuntu Mate ([here](www.ubuntu-mate.org/raspberry-pi/))
