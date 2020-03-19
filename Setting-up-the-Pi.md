@@ -1,7 +1,7 @@
 ## Ubuntu Mate
 Ubuntu Mate's Raspberry Pi version is used in order to have access to ROS Melodic. Multiple step-by-step installation guides can be found online, but the main steps are:
-1. Download Ubuntu Mate ([here](www.ubuntu-mate.org/raspberry-pi/))
-2. Download a SD card flasher (ex. [Balena Etcher](www.balena.io/etcher/))
+1. Download Ubuntu Mate ([here](https://ubuntu-mate.org/raspberry-pi/))
+2. Download a SD card flasher (ex. [Balena Etcher](https://balena.io/etcher/))
 3. Flash the image on your SD card
 
 Once your SD card is ready, you can boot your Pi. A screen, a keyboard and a mouse are needed to navigate in the Pi. Since your Pi is booting for the first time, you'll have to fill out a few information before accessing the desktop. 
