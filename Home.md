@@ -6,7 +6,7 @@ This Wiki contains all the information in order to build our project. It is divi
 The HockusPockus project uses a computer and a Raspberry Pi 3B+ in order to run the code. They both run ROS Melodic and are connected together by an Ethernet cable.
 
 ### Setting up the computer
-The computer is the host of the ROSMASTER. It is in charge of the vision, the ui and the communication. The steps to set it up can be found here:
+The computer is the host of the ROSMASTER. It is in charge of the vision, the UI and the communication. The steps to set it up can be found here:
 
 - [Setting Up the Computer](https://github.com/victoriapc/HockusPockus/wiki/Install-the-code)
 
