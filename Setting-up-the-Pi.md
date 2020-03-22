@@ -11,6 +11,13 @@ From your desktop, open a new terminal. You can update your Pi with the followin
     sudo apt update
     sudo apt upgrade
 
+A broken pipe error may occur. If it is the case, you can fix it with these commands:
+    
+    sudo dpkg -i --force-overwrite /var/cache/apt/archives/nvidia-340_340.107-0ubuntu0~gpu18.04.1_amd64.deb
+    sudo apt -f install
+
+The problem should be solved and you will be able to upgrade your software.
+
 ## SSH
 With SSH, the Pi will be accessible from your computer. For this section, you'll still need the screen, the keyboard and the mouse. 
 
