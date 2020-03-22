@@ -13,7 +13,7 @@ From your desktop, open a new terminal. You can update your Pi with the followin
 
 A broken pipe error may occur. If it is the case, you can fix it with these commands (based on this [problem](https://askubuntu.com/questions/1062171/dpkg-deb-error-paste-subprocess-was-killed-by-signal-broken-pipe):
     
-    sudo dpkg -i --force-overwrite /tmp/apt-dpkg-install-qHGsHr/15-linux-firmware-raspi2_1.20190819-0ubuntu0.18.04.1_armhf.deb
+    sudo dpkg -i --force-overwrite /var/cache/apt/archives/nvidia-340_340.107-0ubuntu0~gpu18.04.1_amd64.deb
     sudo apt -f install
 
 The problem should be solved and you will be able to upgrade your software.
