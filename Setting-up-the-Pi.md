@@ -9,7 +9,7 @@ Once your SD card is ready, you can boot your Pi. A screen, a keyboard and a mou
 From your desktop, open a new terminal. You can update your Pi with the following commands:
 
     sudo apt update
-    sudo apt install
+    sudo apt upgrade
 
 ## SSH
 With SSH, the Pi will be accessible from your computer. For this section, you'll still need the screen, the keyboard and the mouse. 
