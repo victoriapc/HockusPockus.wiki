@@ -51,6 +51,12 @@ In the section 1.4, it is recommended to download the **desktop** version (not d
 
 ## wiringPi.h
 
+The WiringPi allows us to send signals through the Raspberry Pi's pins. It is normally preinstalled in Raspbian, but we need to install it with Ubuntu Mate. In a new terminal, do the following commands:
+
+    git clone https://github.com/WiringPi/WiringPi.git
+    cd WiringPi/
+    ./build
+
 ## Arduino.h
 
 ## Hockus Pockus
