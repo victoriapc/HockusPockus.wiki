@@ -57,8 +57,6 @@ The WiringPi allows us to send signals through the Raspberry Pi's pins. It is no
     cd WiringPi/
     ./build
 
-## Arduino.h
-
 ## Hockus Pockus
 The final step is to download Hockus Pockus' source code. You need to install Git beforehand.
     
