@@ -49,7 +49,7 @@ Directly on your Pi or by SSH, you need to install ROS Melodic. The steps to fol
 
 In the section 1.4, it is recommended to download the **desktop** version (not desktop-full). You may get errors in the step 1.5. A possible solution is to update and upgrade your Pi once again.
 
-## wiringPi.h
+## WiringPi
 
 The WiringPi allows us to send signals through the Raspberry Pi's pins. It is normally preinstalled in Raspbian, but we need to install it with Ubuntu Mate. In a new terminal, do the following commands:
 
