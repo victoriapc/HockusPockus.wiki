@@ -8,14 +8,16 @@ Once the installation is complete, open a new terminal. You need to update your 
 
 ## ROS
 
-The next thing you need to install is ROS Melodic. Follow the steps provided on this page:
+You need to install is ROS Melodic. Follow the steps provided on this page, downloading the **desktop-full** version.
 
 - https://wiki.ros.org/melodic/Installation/Ubuntu
 
 ## WiringPi
-WiringPi is installed in order to build all packages. However, the library is only used with the packages runned on the Pi.
+WiringPi is installed in order to build all packages. However, the library is only used with the packages runned on the Pi. You can download it with the following commands:
 
-
+    git clone https://github.com/WiringPi/WiringPi.git
+    cd WiringPi/
+    ./build
 
 ## HockusPockus source code
 In order to use the code, you need to clone it in a catkin workspace, located in a directory named 'hockus' created below.
@@ -25,7 +27,6 @@ In order to use the code, you need to clone it in a catkin workspace, located in
     cd hockus/src/
     git clone https://github.com/victoriapc/HockusPockus.git
     cd ..
-    rosdep install --from-paths src --ignore-src -r -y
     catkin_make
 
 
