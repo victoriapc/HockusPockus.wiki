@@ -15,7 +15,7 @@ The Pi is in charge of the motors. It receives the commands from a ROS topic. Th
 - [Setting Up the Pi](https://github.com/victoriapc/HockusPockus/wiki/Setting-Up-the-Pi)
 
 ### Connecting the computer to the Pi
-Once the Pi and the computer are setup, you need to connect them together in order to run ROS across multiple machines. This will allow to run the heaviest packages on the computer, so the Pi doesn't slows down.
+Once the Pi and the computer are setup, you need to connect them together in order to run ROS across multiple machines.
 
 - [Connecting the computer to the Pi](https://github.com/victoriapc/HockusPockus/wiki/Connecting-the-computer-to-the-Pi)
 
