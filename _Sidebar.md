@@ -3,6 +3,7 @@
 **Computer:**
 - [Setting up the computer](https://github.com/victoriapc/HockusPockus/wiki/Setting-up-the-computer)
 - [Setting up the Pi](https://github.com/victoriapc/HockusPockus/wiki/Setting-up-the-Pi)
+- [Connecting the computer to the Pi](https://github.com/victoriapc/HockusPockus/wiki/Connecting-the-computer-to-the-Pi)
 
 **Mechanical:**
 
