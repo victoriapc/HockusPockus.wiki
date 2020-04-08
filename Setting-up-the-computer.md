@@ -19,9 +19,10 @@ WiringPi is installed in order to build all packages. However, the library is on
     cd WiringPi/
     ./build
 
-## HockusPockus source code
-In order to use the code, you need to clone it in a catkin workspace, located in a directory named 'hockus' created below.
-
+## HockusPockus
+In order to use the code, you need to clone the source code in a catkin workspace, located in a directory named 'hockus' created below. You can achieve this with Git.
+ 
+    sudo apt install git
     cd ~/
     mkdir -p hockus/src/
     cd hockus/src/
