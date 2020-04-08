@@ -64,7 +64,7 @@ The final step is to download Hockus Pockus' source code. You need to install Gi
 
 Create your ROS workspace and build it.
 
-    cd
+    cd ~/
     mkdir -p hockus/src
     cd hockus/src
     git clone https://github.com/victoriapc/HockusPockus.git
