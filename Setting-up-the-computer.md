@@ -12,13 +12,9 @@ The next thing you need to install is ROS Melodic. Follow the steps provided on 
 
 - https://wiki.ros.org/melodic/Installation/Ubuntu
 
-## Linux
+## WiringPi
+WiringPi is installed in order to build all packages. However, the library is only used with the packages runned on the Pi.
 
-To use ROS Melodic on a Raspberry Pi, you need to flash your microSD card with Ubuntu Mate 18.04. You can follow the tutorial below.
-
-https://roboticsbackend.com/install-ubuntu-mate-18-04-on-raspberry-pi-3-b/
-
-## External library installation
 
 
 ## HockusPockus source code
