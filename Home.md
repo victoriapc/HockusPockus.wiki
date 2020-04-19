@@ -20,7 +20,15 @@ Once the Pi and the computer are setup, you need to connect them together in ord
 - [Connecting the computer to the Pi](https://github.com/victoriapc/HockusPockus/wiki/Connecting-the-computer-to-the-Pi)
 
 ## Mechanical
+The *CADs* section contains all of the parts needed to build the project. It is divided in two folders: the table and the mecanism. In the table folder, you can find the files for each part of the table. Depending on the number of players, you can choose which center piece to use. For the mecanism, you'll also be able to access to all of the parts that needs to be printed.
+
+### Material needed
+This page act as a BOM. It shows which parts are needed and how many. It includes all of the pieces, including the motors, the bearings and the belt used.
+
 - [Material Needed](https://github.com/victoriapc/HockusPockus/wiki/Material-needed)
+
+### How to assemble
+This section contains the steps to follow in order to assemble the different pieces of the table and the mecanism. It includes small videos that you can follow.
 
 - [How to assemble](https://github.com/victoriapc/HockusPockus/wiki/How-to-assemble)
 
