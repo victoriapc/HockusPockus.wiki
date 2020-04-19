@@ -3,7 +3,6 @@ The construction of this project takes in consideration that the user has access
 Make sure you read the section Material Needed to have all parts ready to install.
 
 ## Assembly
-
 ### Table 
 
 
@@ -12,7 +11,7 @@ Make sure you read the section Material Needed to have all parts ready to instal
 
 To build the mecanism, please look at the **video below**. This is a video of an exploded view of the mecanism.
 
-[![Watch the video](http://i3.ytimg.com/vi/0_Qw4LT7WKk/maxresdefault.jpg)](https://youtu.be/0_Qw4LT7WKk)
+[![Watch the video](/ressources/mecanisme/mecanisme.gif)](https://youtu.be/0_Qw4LT7WKk)
 
 #### The mains steps are: 
 1. Build the 6 pulleys as shown:
