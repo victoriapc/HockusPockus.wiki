@@ -60,3 +60,5 @@ To build the mecanism, please look at the **video below**. This is a video of an
 
 That's it! Make sure everything is thight and well aligned. Don't hesitate to loose the aligment screws, run the carts on the rods to make sure both rods on the sides are parallel and then screw thight them back.
 
+You should have something close to that:
+[[/ressources/mecanisme/mecanisme.PNG|ALT TEXT]]
