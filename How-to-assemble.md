@@ -39,7 +39,7 @@ Make sure you read the section Material Needed to have all parts ready to instal
 
 ### Assembly
 
-
+[[/ressources/mecanisme/mecanisme.PNG|ALT TEXT]]
 
 
 
