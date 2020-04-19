@@ -34,20 +34,12 @@ For the table, the following pieces need to be cut by hand or with a laser cutte
 ## Robot
 
 ### Preparation
-For the robot and the attachement to the table to following pieces need to be print :
+Make sure you read the section Material Needed to have all parts ready to install.
 
-- 1x pusher_2parts.stl
-- 2x BUSHING.stl
-- 2x LATERAL_SLIDER.stl
-- 2x LATERAL_SUPPORT.stl
-- 2x MOTOR_PULLEY.stl
-- 1x MOTOR_HOLDER_RIGHT.stl
-- 1x MOTOR_HOLDER_LEFT.stl
-- 6x 623_PULLEY
 
 ### Assembly
 
-
+<video src="assemblage_mecanisme.mp4" width="320" height="200" controls preload></video>
 
 
 
