@@ -5,13 +5,17 @@ Make sure you read the section Material Needed to have all parts ready to instal
 ## Assembly
 ### Table 
 
+To build the table, please look at the **video below**. This is a video of an exploded view of the table.
 
+[![Watch the video](ressources/table/table.gif)](https://youtu.be/SSmGjcBYd9o)
+
+To put the parts together, use **glue** and **wooden screws**.
 
 ### Robot
 
 To build the mecanism, please look at the **video below**. This is a video of an exploded view of the mecanism.
 
-[![Watch the video](ressources/mecanisme/mecanism.gif)](https://youtu.be/0_Qw4LT7WKk)
+[![Watch the video](ressources/mecanisme/mecanisme.gif)](https://youtu.be/0_Qw4LT7WKk)
 
 #### The mains steps are: 
 1. Build the 6 pulleys as shown:
