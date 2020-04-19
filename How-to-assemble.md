@@ -39,8 +39,7 @@ Make sure you read the section Material Needed to have all parts ready to instal
 
 ### Assembly
 
-<video src="assemblage_mecanisme.mp4" width="320" height="200" controls preload></video>
-
+[alt](mecanisme.png)
 
 
 
