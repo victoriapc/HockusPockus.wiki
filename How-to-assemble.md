@@ -42,5 +42,5 @@ Make sure you read the section Material Needed to have all parts ready to instal
 [[/ressources/mecanisme/mecanisme.PNG|ALT TEXT]]
 
 
-[![Watch the video](https://img.youtube.com/vi/<0_Qw4LT7WKk>/0.jpg](https://youtu.be/0_Qw4LT7WKk)
+[![Watch the video](http://i3.ytimg.com/vi/0_Qw4LT7WKk/maxresdefault.jpg](https://youtu.be/0_Qw4LT7WKk)
 
