@@ -16,7 +16,7 @@ Then, click on the start button
 ![alt](ressources/visionConfig/startButton.png)
 
 ## Configuration of the limits of the robot
-Then, you need to define the play area of the robot. To do so, enter the width and height that the robot can reach (the default values are good if you followed our instructions when you built the mecanism, but you can change them if you made it bigger or smaller). These values are in meters. Then, make sure that the robot is positionned at the top left corner of the screen. This will correspond to its home position and its lower position limits. Click on the center of the robot. It will then move to the bottom right corner of the screen. Click on its center again. This corresponds to its upper position limits. The robot will return to its home position.
+Then, you need to define the play area of the robot. To do so, enter the width and height that the robot can reach (the default values are good if you followed our instructions when you built the mecanism, but you can change them if you made it bigger or smaller). These values are in meters. Then, make sure that the robot is positionned at the top left corner of the screen. This will correspond to its home position and its lower position limits. Click on the center of the robot. 
 ![alt](ressources/visionConfig/firstClick.png)
 
 It will then move to the bottom right corner of the screen. Wait for it to reach its destination and click on its center again. This corresponds to its upper position limits. The robot will return to its home position.
