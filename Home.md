@@ -33,8 +33,12 @@ This section contains the steps to follow in order to assemble the different pie
 - [Assembling the table and the mecanism](https://github.com/victoriapc/HockusPockus/wiki/Assembling-the-table-and-the-mecanism)
 
 ## User Interaction
-Once the computer and mechanical setup are completed, the user can finally launch the project and interact with the robot through the WebApp. To acheive this, the code has to be launch on the computer and on the Pi:
+Once the computer and mechanical setup are completed, the user can finally launch the project and interact with the robot through the WebApp. 
+
+### Launching the project
+To acheive this, the code has to be launch on the computer and on the Pi:
 - [Launching the project](https://github.com/victoriapc/HockusPockus/wiki/Launching-the-project)
 
+### Configuring the vision algorithm
 The vision algorithm can be reconfigured to get better performances. It can be acheived by following this tutorial.
 - [Configuring the vision algorithm](https://github.com/victoriapc/HockusPockus/wiki/Configuring-the-vision-algorithm)
