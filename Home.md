@@ -33,4 +33,4 @@ This section contains the steps to follow in order to assemble the different pie
 - [How to assemble](https://github.com/victoriapc/HockusPockus/wiki/How-to-assemble)
 
 ## User Interaction
-- [Setting up the puck detector](https://github.com/victoriapc/HockusPockus/wiki/Reconfiguring-the-vision-algorithm-from-the-UI)
+- [Setting up the puck detector](https://github.com/victoriapc/HockusPockus/wiki/Configuring-the-vision-algorithm-from-the-UI)
