@@ -1,4 +1,4 @@
-## Game pieces: 
+## Game piece
 You will need a 3D printer to print the following parts:
 - 1x Puck.stl 
 - 1x Stick.stl
