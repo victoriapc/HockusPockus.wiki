@@ -30,4 +30,4 @@ On the computer, the UI should be open and you will be able to see the home page
 * See the robot's position coordinate
 * See the puck's position coordinate
 
-You can also access other pages, like the webcam's configuration page. The next tutorial shows you how to configure the vision algorithm.
+You can also access other pages, like the webcam's configuration page or the settings. The next tutorial shows you how to configure the vision algorithm.
