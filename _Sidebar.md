@@ -12,4 +12,4 @@
 - [How to assemble](https://github.com/victoriapc/HockusPockus/wiki/How-to-assemble)
 
 **User Interaction:**
-- [Configuring the vision algorithm from the UI](https://github.com/victoriapc/HockusPockus/wiki/Configuring-the-vision-algorithm-from-the-UI)
+- [Configuring the vision algorithm](https://github.com/victoriapc/HockusPockus/wiki/Configuring-the-vision-algorithm)
