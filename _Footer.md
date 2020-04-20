@@ -9,7 +9,7 @@
 
 - [Material Needed](https://github.com/victoriapc/HockusPockus/wiki/Material-needed)
 
-- [How to assemble](https://github.com/victoriapc/HockusPockus/wiki/How-to-assemble)
+- [Assembling the table and the mecanism](https://github.com/victoriapc/HockusPockus/wiki/Assembling-the-table-and-the-mecanism)
 
 **User Interaction:**
 - [Configuring the vision algorithm](https://github.com/victoriapc/HockusPockus/wiki/Configuring-the-vision-algorithm)
