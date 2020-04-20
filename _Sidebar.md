@@ -12,4 +12,5 @@
 - [Assembling the table and the mecanism](https://github.com/victoriapc/HockusPockus/wiki/Assembling-the-table-and-the-mecanism)
 
 **User Interaction:**
+- [Launching the project](https://github.com/victoriapc/HockusPockus/wiki/Launching-the-project)
 - [Configuring the vision algorithm](https://github.com/victoriapc/HockusPockus/wiki/Configuring-the-vision-algorithm)
