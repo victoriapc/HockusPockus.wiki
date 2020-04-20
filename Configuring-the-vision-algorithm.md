@@ -1,4 +1,3 @@
-# Calibration of the vision algorithm #
 The detection of the puck is configurable. This is useful if you change the color of the puck. You can also use this if the ambient lighting changes so much that the robot starts to perform badly. Below, you'll find a video that shows the steps to calibrate your camera. If you need additional information, the steps are detailed underneath the video. 
 
 # Video
