@@ -30,7 +30,7 @@ This page act as a BOM. It shows which parts are needed and how many. It include
 ### How to assemble
 This section contains the steps to follow in order to assemble the different pieces of the table and the mecanism. It includes small videos that you can follow.
 
-- [How to assemble](https://github.com/victoriapc/HockusPockus/wiki/How-to-assemble)
+- [Assembling the table and the mecanism](https://github.com/victoriapc/HockusPockus/wiki/Assembling-the-table-and-the-mecanism)
 
 ## User Interaction
 - [Configuring the vision algorithm](https://github.com/victoriapc/HockusPockus/wiki/Configuring-the-vision-algorithm)
