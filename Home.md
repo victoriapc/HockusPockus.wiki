@@ -32,6 +32,11 @@ This section contains the steps to follow in order to assemble the different pie
 
 - [Assembling the table and the mecanism](https://github.com/victoriapc/HockusPockus/wiki/Assembling-the-table-and-the-mecanism)
 
+## Electrical
+Once the table is built, the two NEMA 17 stepper motors need to be connected to a power source and the A4988 drivers in order to communicate with the Pi. The following tutorial shows the steps required to achieve this.
+
+- [Connecting the motors](https://github.com/victoriapc/HockusPockus/wiki/Connecting-the-motors)
+
 ## User Interaction
 Once the computer and mechanical setup are completed, the user can finally launch the project and interact with the robot through the WebApp. 
 
