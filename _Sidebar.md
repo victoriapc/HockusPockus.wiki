@@ -8,7 +8,6 @@
 **Mechanical:**
 
 - [Material Needed](https://github.com/victoriapc/HockusPockus/wiki/Material-needed)
-
 - [Assembling the table and the mecanism](https://github.com/victoriapc/HockusPockus/wiki/Assembling-the-table-and-the-mecanism)
 
 **User Interaction:**
