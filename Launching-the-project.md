@@ -1,0 +1,1 @@
+Once the computer and the Pi are configured, and that the table and the mecanism are assembled, you'll be able to launch the project in order to use it. 
