@@ -1,11 +1,10 @@
-The construction of this project takes in consideration that the user has access to a 3D printer and a laser cutter.
 ## Preparation
 Make sure you read the section Material Needed to have all parts ready to install.
 
 ## Assembly
 ### Table 
 
-To build the table, please look at the **video below**. This is a video of an exploded view of the table.
+To build the table, have a look at the **video below**. This is a video of an exploded view for a 2 player table. In the first part, you can see the paly zone assembly.
 
 [![Watch the video](ressources/table/table.gif)](https://youtu.be/SSmGjcBYd9o)
 
