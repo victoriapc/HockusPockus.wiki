@@ -12,4 +12,4 @@
 - [How to assemble](https://github.com/victoriapc/HockusPockus/wiki/How-to-assemble)
 
 **User Interaction:**
-- [Setting up the puck detector](https://github.com/victoriapc/HockusPockus/wiki/Configuring-the-vision-algorithm-from-the-UI)
+- [Configuring the vision algorithm](https://github.com/victoriapc/HockusPockus/wiki/Configuring-the-vision-algorithm)
