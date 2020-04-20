@@ -27,7 +27,7 @@ This page act as a BOM. It shows which parts are needed and how many. It include
 
 - [Material Needed](https://github.com/victoriapc/HockusPockus/wiki/Material-needed)
 
-### How to assemble
+### Assembling the table and the mecanism
 This section contains the steps to follow in order to assemble the different pieces of the table and the mecanism. It includes small videos that you can follow.
 
 - [Assembling the table and the mecanism](https://github.com/victoriapc/HockusPockus/wiki/Assembling-the-table-and-the-mecanism)
